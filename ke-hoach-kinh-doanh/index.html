@@ -33,6 +33,51 @@ td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .m-js .m-r.m-in{opacity:1;transform:none}}
 @media print{.m-js .m-r{opacity:1!important;transform:none!important}}
 </style>
+<style id="m2">/* Chuyển động nâng cao 30/12/2026 */
+@media (prefers-reduced-motion:no-preference){
+@keyframes m2up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes m2down{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+@keyframes m2left{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@keyframes m2pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes m2gx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes m2gy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes m2spin{from{transform:rotate(-180deg) scale(.4)}to{transform:none}}
+@keyframes m2fade{from{opacity:0}to{opacity:1}}
+@keyframes m2glow{0%,100%{box-shadow:0 0 0 0 rgba(255,106,0,0)}50%{box-shadow:0 0 0 10px rgba(255,106,0,.22)}}
+@keyframes m2sec{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes m2line{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.m2-sec{animation:m2sec .45s cubic-bezier(.2,.8,.2,1) both}
+.m2-hero .logos{animation:m2left .7s cubic-bezier(.2,.8,.2,1) both}
+.m2-hero h1{animation:m2up .8s .12s cubic-bezier(.2,.8,.2,1) both}
+.m2-hero .conf,.m2-hero .wrap>div:first-child>p:last-child{animation:m2fade .8s .3s both}
+.m2-hero .kpi{animation:m2pop .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.35s + var(--i,0)*.12s)}
+.m2g:not(.m2on) .gb,.m2g:not(.m2on) .qb div,.m2g:not(.m2on) .tier i,.m2g:not(.m2on) .mbar i{transform:scale(0)}
+.m2g:not(.m2on)>*,.m2g:not(.m2on) .ani{opacity:0}
+.m2g.m2on .gr{animation:m2left .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.07s)}
+.m2g.m2on .gb{transform-origin:left center;animation:m2gx .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.2s + var(--i,0)*.09s)}
+.m2g.m2on .tet{transform-origin:top;animation:m2line .9s .5s cubic-bezier(.2,.8,.2,1) both}
+.m2g.m2on .qb{animation:m2fade .4s both;animation-delay:calc(var(--i,0)*.12s)}
+.m2g.m2on .qb div{transform-origin:bottom;animation:m2gy .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.m2g.m2on .tier{animation:m2fade .4s both;animation-delay:calc(var(--i,0)*.12s)}
+.m2g.m2on .tier i{transform-origin:bottom;animation:m2gy .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.m2g.m2on .mc{animation:m2up .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.08s)}
+.m2g.m2on .mbar i{transform-origin:left;animation:m2gx 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.3s + var(--i,0)*.08s)}
+.m2g.m2on>.ls{animation:m2down .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.1s)}
+.m2g.m2on>.rule{animation:m2left .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.12s)}
+.m2g.m2on>.medal{animation:m2pop .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.1s)}
+.m2g.m2on>.medal i{animation:m2spin .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.1s)}
+.m2g.m2on>.case{animation:m2up .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.08s)}
+.m2g.m2on>.sch{animation:m2up .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.15s)}
+.m2g.m2on>.sch.fin{animation:m2pop .7s cubic-bezier(.2,.8,.2,1) both,m2glow 1.6s 1s 2;animation-delay:calc(var(--i,0)*.15s),1.1s}
+.m2g.m2on>li,.m2g.m2on>div,.m2g.m2on>.tile{animation:m2up .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.07s)}
+.m2g.m2on>tr{animation:m2fade .5s both;animation-delay:calc(min(var(--i,0),12)*.04s)}
+.ls,.rule,.case,.medal,.mc,.sch,.flist li,.rnotes li,.sop li,.conds>div,.rates>div,.focus>div{transition:transform .2s ease,box-shadow .2s ease}
+.ls:hover,.rule:hover,.case:hover,.medal:hover,.mc:hover,.sch:hover,.flist li:hover,.rnotes li:hover,.sop li:hover,.conds>div:hover,.rates>div:hover,.focus>div:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.08)}
+.ci{overflow:hidden}.ci img{transition:transform .5s ease}.case:hover .ci img{transform:scale(1.06)}
+#tabs a{transition:color .2s,border-color .25s}
+}
+@media print{.m2g *,.m2g>*{opacity:1!important;transform:none!important;animation:none!important}}
+</style>
 </head>
 <body>
 
@@ -558,5 +603,21 @@ document.documentElement.classList.add('m-js');
 els.forEach(function(e){var p=e.parentElement,k=0,c=p.firstElementChild;for(;c&&c!==e;c=c.nextElementSibling)if(c.classList.contains('m-r'))k++;e.style.setProperty('--md',Math.min(k,6)*.07+'s')});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;io.unobserve(e);e.classList.add('m-in');setTimeout(function(){e.classList.remove('m-r','m-in');e.style.removeProperty('--md')},1200)})},{rootMargin:'0px 0px -6% 0px',threshold:.08});
 els.forEach(function(e){io.observe(e)})})();</script>
+<script id="m2-js">(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+var Q=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var hero=document.querySelector('.hero');if(hero){hero.classList.add('m2-hero');Q('.kpi',hero).forEach(function(k,i){k.style.setProperty('--i',i)})}
+function count(el){var o=el.dataset.cu||(el.dataset.cu=el.textContent),m=o.match(/^(\d+)(\D*)$/);if(!m)return;var n=+m[1],t0=null;function f(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+m[2];if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+Q('.kpi b').forEach(function(b){setTimeout(function(){count(b)},450)});
+var G=[['#gantt','.gr'],['#qbars','.qb'],['#months','.mc'],['.tiers','.tier'],['#lsrc','.ls'],['.rules','.rule'],['.rnotes','li'],['.medals','.medal'],['#cases','.case'],['.schemes','.sch'],['.sop','li'],['.conds','div'],['.rates','div'],['.flist','li'],['.focus','div'],['.docs','li'],['#price tbody','tr'],['#benefit tbody','tr'],['#addons tbody','tr']];
+var groups=[];G.forEach(function(g){Q(g[0]).forEach(function(c){var kids=Q(':scope>'+g[1],c);if(g[0]=='#gantt')kids=Q(g[1],c);if(!kids.length)return;kids.forEach(function(k,i){k.style.setProperty('--i',i);Q('.gb',k).forEach(function(b){b.style.setProperty('--i',i)})});c.classList.add('m2g');groups.push(c)})});
+var CU='.qb b,.tier b,.rule b,.medal b,.conds b,.mc header b';
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var c=x.target;io.unobserve(c);c.classList.add('m2on');Q(CU,c).forEach(count)})},{threshold:.15});
+function arm(root){groups.forEach(function(c){if(root.contains(c)){c.classList.remove('m2on');io.unobserve(c);io.observe(c)}})}
+groups.forEach(function(c){io.observe(c)});
+function secIn(){var s=Q('main>section,section.wrap').filter(function(x){return !x.hidden})[0];if(!s)return;s.classList.remove('m2-sec');void s.offsetWidth;s.classList.add('m2-sec');arm(s)}
+addEventListener('hashchange',secIn);
+var sub=document.getElementById('sub');if(sub)sub.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;setTimeout(function(){var p=document.getElementById(b.dataset.p);if(p){p.classList.remove('m2-sec');void p.offsetWidth;p.classList.add('m2-sec');arm(p)}},0)});
+addEventListener('beforeprint',function(){groups.forEach(function(c){c.classList.add('m2on')})});
+})();</script>
 </body>
 </html>
